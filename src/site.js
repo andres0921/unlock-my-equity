@@ -6,6 +6,23 @@ export const SITE_NAME = "Unlock My Equity USA";
 export const PREAPPROVAL_LINK =
   "https://axenmortgageheloc.com/account/heloc/register?referrer=45c7a24f-ed59-4272-9b9c-65d3850bc9b8";
 
+// Online HELOC applications from Andres's network of resources ("Other ways to
+// get started"). Use these URLs exactly as provided, including the referrer.
+export const HELOC_OPTIONS = [
+  {
+    name: "Nexa Mortgage HELOC",
+    text: "Start a HELOC application online with Nexa Mortgage.",
+    cta: "Start application",
+    href: "https://heloc.nexamortgage.com/invite/nexa-mortgage-llc/andres-aviles/signup",
+  },
+  {
+    name: "Nexa Lending HELOC application",
+    text: "Start a HELOC application online with Nexa Lending.",
+    cta: "Start application",
+    href: "https://loans.nexalending.com/account/heloc/register?referrer=45c7a24f-ed59-4272-9b9c-65d3850bc9b8",
+  },
+];
+
 export const NMLS_CONSUMER_ACCESS_LINK =
   "https://nmlsconsumeraccess.org/TuringTestPage.aspx?ReturnUrl=/EntityDetails.aspx/COMPANY/1660690";
 

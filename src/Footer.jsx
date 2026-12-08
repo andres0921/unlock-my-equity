@@ -1,5 +1,6 @@
 import {
   GUIDES,
+  HELOC_OPTIONS,
   NMLS_CONSUMER_ACCESS_LINK,
   PHONE,
   PREAPPROVAL_LINK,
@@ -40,6 +41,16 @@ export function Footer() {
                 </a>
               ))}
               <a href={PREAPPROVAL_LINK}>Get Pre-Approved</a>
+            </div>
+
+            <h3 className="footer-subhead">Network resources</h3>
+            <div className="footer-links">
+              {HELOC_OPTIONS.map((o) => (
+                <a key={o.href} href={o.href} target="_blank" rel="noopener noreferrer">
+                  {o.name}
+                  <span className="sr-only"> (opens a third-party site in a new tab)</span>
+                </a>
+              ))}
             </div>
 
             <h3 className="footer-subhead">Legal</h3>
