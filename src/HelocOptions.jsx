@@ -45,7 +45,7 @@ export function HelocOptions() {
           ))}
         </ul>
         <p className="heloc-options-note">
-          These links open third-party application sites in a new tab.
+          These links open third-party application sites in a{"\u00A0"}new{"\u00A0"}tab.
         </p>
       </div>
     </section>
