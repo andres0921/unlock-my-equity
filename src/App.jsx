@@ -7,6 +7,7 @@ import {
   STATES,
 } from "./site";
 import { Footer } from "./Footer";
+import { HelocOptions } from "./HelocOptions";
 import { LeadForm } from "./LeadForm";
 import { Icon, Illo, SiteHeader, StickyCta } from "./ui";
 
@@ -619,6 +620,9 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        {/* ---------------- Other ways to get started (network resources) ---------------- */}
+        <HelocOptions />
 
         {/* ---------------- How it works ---------------- */}
         <section className="band" id="how-it-works" aria-labelledby="how-title">
